@@ -1,0 +1,1 @@
+# Configuring the git user account
