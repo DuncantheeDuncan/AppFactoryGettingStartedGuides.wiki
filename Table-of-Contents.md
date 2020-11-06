@@ -35,9 +35,7 @@ git push
 git pull
 git stash 
 
-Create a GitHub repository called AppFactoryGettingStartedGuides (over time this repo will have multiple Wiki’s)
-Create a Wiki in the repository  called Getting Started with Git
-Update the README of the repo to include a description and table of contents (table of contents must link to the Wiki)
+
 Create a guide for Getting Started with Git. This guide should look at the commonly used Git functionality such as:
 Initializing a repo
 Gitignore file
