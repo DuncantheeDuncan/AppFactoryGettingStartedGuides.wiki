@@ -6,14 +6,8 @@
    * [Set up git](Set-up-git) 
    * [Configure user](Configure-Account) 
 
-
-
-
-
-
-
-
 * [Deep dive with commands]()
+
    * [Create a repo](github.com) 
    * [Committing](github.com)
    * [Connecting to the remote](github.com) 
