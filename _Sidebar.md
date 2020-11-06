@@ -1,7 +1,7 @@
 # AppFactory Getting Started Guides
 
 ## Getting Started with Git 
-* [Quickstart]()
+* [Quickstart](home)
 
    * [Set up git](Set-up-git) 
    * [Configure user](Configure-Account) 
