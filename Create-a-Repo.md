@@ -31,9 +31,16 @@ Your folder is now recognized as a Repository by Git, That means you can execute
 
 ## Cloning
 
+**This is the [project](https://github.com/DuncantheeDuncan/Helow-world) you will be following throughout this guide**, you will copy the repo to your local machine you will achieve that by making use of the `clone` command. First, type this on your terminal
 
+     # cloning 
+     :~/Documents$ git clone https://github.com/DuncantheeDuncan/Helo-world.git 
 
+     # navigating
+     :~/Documents$ cd Hello-world # The name of the repo
 
+     # output
+     :~/Documets/Hello-world
 
-
+#### viola!! you have yourself a repository and is ready to be worked on.
 
