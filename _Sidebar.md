@@ -9,7 +9,7 @@
 * [Deep dive with Git commands]()
 
    * [Create a repo](Create-a-repo) 
-      * [git init]()
+      * [git init](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#creating-a-repo)
       * [git clone]()
 
    * git add
