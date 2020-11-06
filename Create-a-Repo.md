@@ -9,4 +9,11 @@ To have a project you must have a folder that will contain your files, this 'fol
     ~ $: ls
 That will give a list of folders (if any) inside the root folder
 
+![working tree](https://duncantheeduncan.github.io/my-git-images/AppFactoryGettingStartedGuides/GettingStartedwithGit/ls.png)
+
+    # To move to your project root folder
+    ~ $: cd project_name
+
+Now the repo is ready, you need to add a file
+
 
