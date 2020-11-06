@@ -13,8 +13,8 @@
    * git add
    * [git status]()
    * [Committing](github.com) | Amending a git commit message
-   * [Connecting to the remote](github.com) | Gitignore file
-
+   * [Connecting to the remote](github.com) |  **will remove remote later on the section **
+   * Gitignore file
    * [pushing](github.com) 
    * [pulling](github.com) 
    * [branching](github.com)  | [merging](github.com) 
