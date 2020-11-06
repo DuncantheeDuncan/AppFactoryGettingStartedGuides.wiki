@@ -18,7 +18,7 @@ That will give a list of folders (if any) inside the root folder
 
 
 
-## Initialising your project
+## Initialising
 
 Now that you successfully created your repo, you need to initialize it, that is because most other Git commands are not available outside of an initialized repository, so this is usually the first command you'll run in a new project. Let's create a new Git repository form your terminal by typing inside your project root folder
 
@@ -27,7 +27,11 @@ Now that you successfully created your repo, you need to initialize it, that is 
      # output
        Initialized empty Git repository in /home/projects/your_project/.git/
 
-Your folder is now recognized as a Repository by Git. That means you can execute almost all the git commands available 
+Your folder is now recognized as a Repository by Git, That means you can execute almost all the git commands available.
+
+## Cloning
+
+
 
 
 
