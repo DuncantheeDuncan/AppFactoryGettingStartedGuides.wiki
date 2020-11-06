@@ -4,7 +4,7 @@
 * [Quickstart]()
 
    * [Set up git](Set-up-git) 
-   * [Configure user](Configure Account) 
+   * [Configure user](Configure-Account) 
 
 
 
