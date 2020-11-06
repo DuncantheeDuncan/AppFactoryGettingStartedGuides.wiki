@@ -2,14 +2,12 @@
 
 ## Getting Started with Git 
 * [Quickstart](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki#welcome-to-the-git-research-project-wiki)
-
    * [Set up git](Set-up-git) 
    * [Configure user](Configure-Account) 
 
 * [Deep dive with Git commands]()
-
    * [Create a repo](Create-a-repo) 
-      * [git init](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#creating-a-repo)
+      * [git init]()
       * [git clone]()
 
    * git add
