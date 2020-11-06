@@ -3,7 +3,7 @@
 ## Getting Started with Git 
 * [Quickstart]()
 
-   * [Set up git](setting-up-git) 
+   * [Set up git](Set-up-git) 
    * [Configure user](configuring-the-git-user-account) 
 
 
