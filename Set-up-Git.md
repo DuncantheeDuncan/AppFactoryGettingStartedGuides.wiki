@@ -9,7 +9,7 @@ It is a program for keeping track of changes over time, known in programming as 
 
 **Windows:**
 
-It's recommended to download GitHub for Windows, which includes Git and has an easier install: windows.github.com. Use the Git Shell for your terminal. or follow this link [git install](https://gitforwindows.org/)
+It's recommended to download GitHub for Windows, which includes Git and has an easier [install] (https://desktop.github.com/) Use the Git Shell for your terminal. or follow this link [git install](https://gitforwindows.org/)
 
 **Mac:** 
 
