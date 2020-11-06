@@ -7,8 +7,8 @@
 
 * [Deep dive with Git commands]()
    * [Create a repo](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#creating-a-repo) 
-      * [Git init]()
-      * [Git clone]()
+      * [Git init](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#initialising)
+      * [Git clone](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#cloning)
 
    * git add
    * [git status]()
