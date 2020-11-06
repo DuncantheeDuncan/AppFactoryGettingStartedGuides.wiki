@@ -7,9 +7,13 @@
    * [Configure user](Configure-Account) 
 
 * [Deep dive with Git commands]()
-git status
-   * [Create a repo](github.com) | git init | git clone
-git add
+
+   * [Create a repo](Create-a-repo) 
+      * [git init]()
+      * [git clone]()
+
+   * git add
+   * [git status]()
    * [Committing](github.com) | Amending a git commit message
    * [Connecting to the remote](github.com) | Gitignore file
 
