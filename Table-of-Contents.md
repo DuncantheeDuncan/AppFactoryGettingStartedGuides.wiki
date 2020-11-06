@@ -1,19 +1,4 @@
-* [Quickstart]()
 
-   * [Set up git](https://github.com/DuncantheeDuncan/git-research-project/wiki/Set-up-git#setting-up-git) 
-   * [Configure user](https://github.com/DuncantheeDuncan/git-research-project/wiki/github.com#configuring-the-git-user-account) 
-
-
-* [Deep dive with commands]()
-   * [Create a repo](github.com) 
-   * [Committing](github.com)
-   * [Connecting to the remote](github.com) 
-   * [pushing](github.com) 
-   * [pulling](github.com) 
-   * [merging](github.com) 
-   * [branching](github.com) 
-   * [clonning](github.com) 
-   * [roll back](github.com)
 
 git config
 git init
