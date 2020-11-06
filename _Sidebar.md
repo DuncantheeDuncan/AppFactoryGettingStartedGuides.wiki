@@ -6,9 +6,9 @@
    * [Configure user](Configure-Account) 
 
 * [Deep dive with Git commands]()
-   * [Create a repo](Create-a-repo) 
-      * [git init]()
-      * [git clone]()
+   * [Create a repo](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#creating-a-repo) 
+      * [Git init]()
+      * [Git clone]()
 
    * git add
    * [git status]()
