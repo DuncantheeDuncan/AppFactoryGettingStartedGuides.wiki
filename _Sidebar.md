@@ -10,7 +10,7 @@
       * [Git init](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#initialising)
       * [Git clone](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#cloning)
 
-   * git add
+   * git add # next
    * [git status]()
    * [Committing](github.com) | Amending a git commit message
    * [Connecting to the remote](github.com) |  **will remove remote later on the section **
