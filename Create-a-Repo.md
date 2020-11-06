@@ -1,5 +1,6 @@
-# Creating a Repository
+# Repository
 
+## Creating a repo
 To have a project you must have a folder that will contain your files, this 'folder' throughout is referred to as a **repo** or **repository**. Creating a repository for your project you will need to fire-up the terminal/CMD and type :
 
      # To Create a repo
@@ -7,6 +8,7 @@ To have a project you must have a folder that will contain your files, this 'fol
      
     # Check repo
     ~ $: ls
+
 That will give a list of folders (if any) inside the root folder
 
 ![working tree](https://duncantheeduncan.github.io/my-git-images/AppFactoryGettingStartedGuides/GettingStartedwithGit/ls.png)
@@ -14,6 +16,20 @@ That will give a list of folders (if any) inside the root folder
     # To move to your project root folder
     ~ $: cd project_name
 
-Now the repo is ready, you need to add a file
+
+
+## Initialising your project
+
+Now that you successfully created your repo, you need to initialize it, that is because most other Git commands are not available outside of an initialized repository, so this is usually the first command you'll run in a new project. Let's create a new Git repository form your terminal by typing 
+
+     ~ $: git init
+
+     # output
+       Initialized empty Git repository in /home/projects/your_project/.git/
+
+Your folder is now recognized as a Repository by Git. That means you can execute almost all the git commands available 
+
+
+
 
 
