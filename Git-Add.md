@@ -50,11 +50,11 @@ Now we can use the `git add` command but before we do that let first see if ther
     :~/Documents/Hello-world$ git status
 
     #Output
-      Untracked files:
-      (use "git add <file>..." to include in what will be committed)
-	  index.html
-
-     nothing added to commit but untracked files present (use "git add" to track)
+    #  Untracked files:
+    # (use "git add <file>..." to include in what will be committed)
+    #	  index.html
+    #
+    # nothing added to commit but untracked files present (use "git add" to track)
 
 If you get anything like that, you're on a good track :+1: 
 
@@ -64,6 +64,43 @@ Let's add the changes that you see from your terminal
      :~/Documents/Hello-world$ git add index.hmtl  
      # run this command again  `git status` you should get different output.
 
- 
+I know you might be asking yourself this question 'what if there are 14 more files from different folders within the project that needs to be added?' worry no more, Inside the folder create a new file named `style.css` and in your HTML file add this `<em></em>` to your tags
+
+```html
+<h1><em>- Hello World -<em></h1>
+```
+      # check the state of your repo
+     :~/Documents/Hello-world$ git status
+     # Output
+     # On branch master
+     # Your branch is up to date with 'origin/master'.
+
+     # Changes to be committed:
+     #	new file:   index.html
+
+    # Changes are not staged for commit:
+    #	modified:  index.html
+
+    # Untracked files:
+    #	style.css <-- this is the file you just created 
+
+Now that `index.html` has been modified and there is a new file created `style.css`  in order to commit these new changes you will need to add these files. **Do you still remember your question?**
+     
+The short cut to add all changes to be ready to be staged is `git add .` notice the period `(.)` at the end 
+
+     :~/Documents/Hello-world$ git add .
+               OR
+     :~/Documents/Hello-world$ git add index.html style.css
+
+if the modified files are in separate folders
+
+     :~/Documents/Hello-world$ git add htmlFolder/index.html  cssFolder/style.css # <folder><file>
+
+what if there are 14 more files from different folders within the project that needs to be added now I'm asking you which one will you use:confused:?
+
+     
+
+
+
 
 
