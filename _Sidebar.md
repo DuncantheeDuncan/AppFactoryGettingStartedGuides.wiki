@@ -12,7 +12,7 @@
 
    * [Git add](git-add)
    * [Git Commit](git-commit) 
-      * [Amend commit message]()
+      * [Amend commit message](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/git-commit#git-commit---amend)
 
    * [Connecting to the remote](github.com) |  **will remove remote later on the section **
    * Gitignore file
