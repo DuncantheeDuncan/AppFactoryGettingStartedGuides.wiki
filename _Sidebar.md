@@ -11,8 +11,8 @@
       * [Git clone](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Create-a-repo#cloning)
 
    * [git add](git-add)
-   * [git status]()
-   * [Committing](github.com) | Amending a git commit message
+   * [Committing](github.com) | Amending a git commit message #next
+
    * [Connecting to the remote](github.com) |  **will remove remote later on the section **
    * Gitignore file
    * [pushing](github.com) 
