@@ -13,6 +13,6 @@ If you are following you'd notice that I didn't mention that I also created a `s
 
 # git commit --amend
 
-The `git commit --amend` command allows you to change the most recent commit message. To change the message of the most recent commit that has not been pushed to the remote repository, commit it again using the --amend flag. What the command does is overwriting the most recent commit with the new one.
+The `git commit --amend` command allows you to change the most recent commit message. To change the message of the most recent commit that has not been pushed to the remote repository, commit it again using the `--amend` command What the command does is overwriting the most recent commit with the new one.
 
        $ git commit --amend -m "Added index.html, updated <h1> tag, added style.css file" # updating a commit
