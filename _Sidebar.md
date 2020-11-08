@@ -19,11 +19,10 @@
    * [Git push](pushing) 
    * [Git pull](git-pull) 
    * [Git branch](git-brach)
-   * [merging](github.com) 
+   * [Git merge](git-merge) 
    * git log | [roll back](github.com)
 Staging 
 git stash 
-git show | commits |
 Adding a git tag / https://git-scm.com/book/en/v2/Git-Basics-Tagging
 
  forking https://github.com/DuncantheeDuncan/Helow-world
