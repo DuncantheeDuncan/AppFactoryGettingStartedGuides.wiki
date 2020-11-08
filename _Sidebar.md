@@ -17,7 +17,7 @@
    * [Connecting to the remote](connecting-to-the-remote)
    * [Git ignore](git-ignore-files)
    * [Git push](pushing) 
-   * [pulling](github.com) 
+   * [Git pull](git-pull) 
    * [branching](github.com)  | [merging](github.com) 
    * git log | [roll back](github.com)
 Staging 
