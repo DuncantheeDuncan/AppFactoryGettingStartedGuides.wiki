@@ -8,6 +8,9 @@ Do the following:
 - Click on the index.html file
 - Click the edit button and add this code
 
+![edit button](https://duncantheeduncan.github.io/my-git-images/AppFactoryGettingStartedGuides/GettingStartedwithGit/edit_button.png)
+
+
 
 ```html
 <div class="container">
@@ -19,7 +22,18 @@ Do the following:
 </div>
 ```
 
-- Add a commit message
+- Add a commit message and commit directly to the master/main branch
 
+![commit message](https://duncantheeduncan.github.io/my-git-images/AppFactoryGettingStartedGuides/GettingStartedwithGit/commit.png)
+
+After that go back to your terminal local repo to pull the changes
+
+     # To pull first, add any modified changes for standing
+      $ git add .
+     # set the commit to help later if you want to roll back
+      $ git commit -m "pulling changes" # the commit message will not go to the online repo
+      $ git pull
+
+Give it a second the local repo will be updated and will contain the HTML tags that you added online. Run the index.html file.
 
 
