@@ -18,7 +18,8 @@
    * [Git ignore](git-ignore-files)
    * [Git push](pushing) 
    * [Git pull](git-pull) 
-   * [branching](github.com)  | [merging](github.com) 
+   * [Git branch](git-brach)
+   * [merging](github.com) 
    * git log | [roll back](github.com)
 Staging 
 git stash 
