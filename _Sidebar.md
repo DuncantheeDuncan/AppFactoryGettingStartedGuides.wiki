@@ -15,7 +15,7 @@
       * [Amend commit message](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/git-commit#git-commit---amend)
 
    * [Connecting to the remote](connecting-to-the-remote)
-   * Gitignore file
+   * [Git ignore](git-ignore-files)
    * [pushing](github.com) 
    * [pulling](github.com) 
    * [branching](github.com)  | [merging](github.com) 
