@@ -20,7 +20,8 @@
    * [Git pull](git-pull) 
    * [Git branch](git-brach)
    * [Git merge](git-merge) 
-   * git log | [roll back](github.com)
+   * [git log](git-log)
+      * [roll back](github.com)
 Staging 
 git stash 
 Adding a git tag / https://git-scm.com/book/en/v2/Git-Basics-Tagging
