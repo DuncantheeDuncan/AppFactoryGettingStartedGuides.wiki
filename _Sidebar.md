@@ -20,7 +20,7 @@
    * [Git pull](git-pull) 
    * [Git branch](git-brach)
    * [Git merge](git-merge) 
-   * [git log](git-log)
-      * [roll back](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Git-log#git-revert)
+   * [Git log](git-log)
+      * [Roll back](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Git-log#git-revert)
 
 <hr>
