@@ -8,7 +8,8 @@ To check the logs type
            $ git log
 You should get something similar to this
 
-logs.png
+![edit button](https://duncantheeduncan.github.io/my-git-images/AppFactoryGettingStartedGuides/GettingStartedwithGit/logs.png)
+
 
 # Git revert
 
