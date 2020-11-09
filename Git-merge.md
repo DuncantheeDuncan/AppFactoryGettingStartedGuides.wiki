@@ -6,8 +6,6 @@ You will be merging the master/main branch with the add_light_effect branch. If 
 
      # git checkout to switch to the receiving branch
        $ git checkout master
-     # Make sure merging branch are up-to-date with the latest remote changes
-       $ git pull  # Pulling  to see if there are any changes on the remote
        $ git merge add_light_effect
 
 
