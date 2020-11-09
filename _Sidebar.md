@@ -23,10 +23,3 @@
    * [git log](git-log)
       * [roll back](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Git-log#git-revert)
 
-Staging 
-git stash 
-Adding a git tag / https://git-scm.com/book/en/v2/Git-Basics-Tagging
-
- forking https://github.com/DuncantheeDuncan/Helow-world
-
- 
