@@ -23,3 +23,4 @@
    * [git log](git-log)
       * [roll back](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki/Git-log#git-revert)
 
+<hr>
