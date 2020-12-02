@@ -1,6 +1,6 @@
 # AppFactory Getting Started Guides
 
-## Getting Started with Git for Beginners
+## Getting Started with Git for Part 1
 * [Quickstart](https://github.com/DuncantheeDuncan/AppFactoryGettingStartedGuides/wiki#welcome-to-the-git-research-project-wiki)
    * [Set up git](Set-up-git) 
    * [Configure user](Configure-Account) 
@@ -25,4 +25,4 @@
 
 <hr>
 
-# Getting Started with Git Advanced -
+## Getting Started with Git Part 2
