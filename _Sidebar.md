@@ -28,3 +28,6 @@
 ## Getting Started with Git Part 2
 
    * [Git part two](Home_) 
+       * [What is GitHub](what-is-github) 
+       * [Git Platforms](git-platforms)
+
