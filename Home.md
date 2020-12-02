@@ -1,4 +1,4 @@
-# Getting Started with Git
+# Getting Started with Git Part One
 ### Welcome to the git-research-project wiki!
 
 ***
