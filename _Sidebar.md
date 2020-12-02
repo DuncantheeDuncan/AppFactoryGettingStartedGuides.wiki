@@ -27,4 +27,4 @@
 
 ## Getting Started with Git Part 2
 
-   * [Home](Home_) 
+   * [Git part two](Home_) 
