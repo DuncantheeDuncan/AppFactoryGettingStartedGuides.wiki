@@ -31,6 +31,7 @@
        * [What is GitHub](what-is-github) 
        * [Git Platforms](git-platforms)
        * [Git Pull Requests](git-pull-requests)
+       * [Adding Tags](adding-tags)
        * [Creating a release](Creating-A-Release)
        * [Git Stash](git-stash)
        * [Git Cherry-pick](git-cherry-pic)
