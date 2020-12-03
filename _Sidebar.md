@@ -32,10 +32,9 @@
        * [Git Platforms](git-platforms)
        * [Git Pull Requests](git-pull-requests)
        * [Creating a release](Creating-A-Release)
-       * [Git Stash]()
-       * [Git Cherry-pick]()
-       * [Git Clean]()
-       * [Git GUI’s]()
+       * [Git Stash](git-stash)
+       * [Git Cherry-pick](git-cherry-pic)
+       * [Git GUI’s](git-gui's)
 
 
 
