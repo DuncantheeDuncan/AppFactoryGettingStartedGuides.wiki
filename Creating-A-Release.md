@@ -1,6 +1,6 @@
 # Creating a release
 
------+-----+------
+Releases in GitHub are the one-stop solution from GitHub to provide software packages in binary files along with their release notes for every release of the software. Binary files are a great way to give the user a version of the software in the form of code until a particular point. 
 
 
 -  On GitHub, navigate to the main page of the repository
